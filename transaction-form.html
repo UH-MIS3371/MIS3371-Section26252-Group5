@@ -142,7 +142,17 @@
 </p>
 </form>
         </section>
-
+        <section aria-labelledby="view-status-heading">
+            <h2 id="view-status-heading">View Status</h2>
+            <form id="status_lookup_form">
+              <p>
+                <label for="status_transaction_id">Transaction ID</label>
+                <input type="text" id="status_transaction_id" required>
+              </p>
+              <button type="submit">View Status</button>
+            </form>
+            <p id="status_lookup_message" aria-live="polite"></p>
+        </section>
     </main>
 
     <footer>
