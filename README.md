@@ -3,6 +3,16 @@
 ## Project Overview
 
 This repository contains the Milestone 1 documentation and future capstone project files for the Employee Shift-Swap System in MIS 3371-26252.
+## Deployed Application
+
+Open the [Employee Shift-Swap System](https://main.d1szf4lns1yewe.amplifyapp.com/).
+
+## Open the Form Locally
+
+1. Open a terminal in the project’s main folder.
+2. Run `npm install` the first time, then run `npm start`.
+3. Leave the terminal running and open http://localhost:3000/transaction-form.html in your browser.
+The local form checks shift-swap requests without AWS. To save a request and look it up later by transaction ID, use the deployed application linked above.
 
 ## Project Purpose
 

@@ -49,7 +49,7 @@ apiForm.addEventListener("submit", async (event) => {
   formMessage.textContent = "Submitting shift-swap request...";
 
   try {
-    const response = await fetch("https://abygqwgavh.execute-api.us-east-1.amazonaws.com/api/shift-swaps", {
+    const response = await fetch("/api/shift-swaps", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -65,17 +65,7 @@ apiForm.addEventListener("submit", async (event) => {
       return;
     }
 
-    if (result.persisted !== true || !result.transactionId) {
-      formMessage.textContent = "Could not confirm that the request was saved.";
-      return;
-    }
-
-    formMessage.textContent =
-      `Request ${result.requestId} submitted. ${result.approvalPath} ` +
-      `Transaction ID: ${result.transactionId}. Copy this ID to check your status later.`;
-
-    statusTransactionInput.value = result.transactionId;
-    statusLookupMessage.textContent = "";
+    formMessage.textContent = `Request checked locally. ${result.approvalPath}`;
   } catch (error) {
     console.error("API connection error:", error);
 
